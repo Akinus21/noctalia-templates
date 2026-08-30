@@ -1,0 +1,8 @@
+[catalog.akspraypaint]
+name        = "AKSprayPaint"
+category    = "wallpaper"
+description = "Writes the active theme's colors to ~/.config/noctalia/colors.json in AKSprayPaint's native format, for every palette source (custom, community, builtin, wallpaper) alike."
+
+[templates.akspraypaint]
+input_path  = "akspraypaint-colors.json"
+output_path = "$XDG_CONFIG_HOME/noctalia/colors.json"
