@@ -1,0 +1,8 @@
+[catalog.niri-colors]
+name        = "Niri Window Colors"
+category    = "wm"
+description = "Syncs niri's focus-ring and border colors to the active Noctalia palette. niri live-reloads config on save, so window outlines update immediately on theme change — no restart or reload command needed."
+
+[templates.niri-colors]
+input_path  = "niri-colors.kdl"
+output_path = "$XDG_CONFIG_HOME/niri/noctalia-colors.kdl"

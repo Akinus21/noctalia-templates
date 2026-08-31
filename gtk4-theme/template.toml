@@ -1,0 +1,8 @@
+[catalog.gtk4-theme]
+name        = "GTK4 Accent Colors"
+category    = "gtk"
+description = "Overrides libadwaita's named GTK4 colors (accent, window, view, headerbar) to match the active Noctalia palette. Read by any GTK4/libadwaita app on next launch."
+
+[templates.gtk4-theme]
+input_path  = "gtk.css"
+output_path = "$XDG_CONFIG_HOME/gtk-4.0/gtk.css"

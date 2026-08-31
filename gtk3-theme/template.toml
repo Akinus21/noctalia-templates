@@ -1,0 +1,8 @@
+[catalog.gtk3-theme]
+name        = "GTK3 Accent Colors"
+category    = "gtk"
+description = "Overrides Adwaita's named GTK3 colors (accent, selection, background/foreground) to match the active Noctalia palette. Read by any GTK3 app on next launch — Nemo, etc."
+
+[templates.gtk3-theme]
+input_path  = "gtk.css"
+output_path = "$XDG_CONFIG_HOME/gtk-3.0/gtk.css"
